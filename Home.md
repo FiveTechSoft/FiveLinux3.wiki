@@ -4,6 +4,8 @@ sudo zypper refresh
 
 sudo zypper update
 
+sudo zypper install fontconfig fonts-config liberation-fonts
+
 sudo zypper install gnome-calculator // para asegurarnos de que el entorno gráfico queda instalado en WSL
 
 sudo zypper install pango pango-tools fontconfig
