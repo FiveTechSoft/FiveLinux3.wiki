@@ -16,6 +16,8 @@ sudo zypper install gtk3-devel pkg-config
 
 pkg-config --modversion gtk+-3.0
 
+sudo zypper install ncurses-devel
+
 sudo zypper install pcre-devel
 
 sudo zypper install libglade2-devel
