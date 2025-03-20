@@ -1,5 +1,25 @@
 **Welcome to the flh wiki!**
 
+sudo zypper refresh
+
+sudo zypper update
+
+sudo zypper install pango pango-tools fontconfig
+
+sudo zypper install dejavu-fonts liberation-fonts
+
+sudo zypper install gcc git mc make
+
+sudo zypper remove gtk2
+
+sudo zypper install gtk3-devel pkg-config
+
+pkg-config --modversion gtk+-3.0
+
+sudo zypper install libglade2-devel
+
+sudo zypper install gtk3-devel pkg-config
+
 wayland screen manager does **NOT** allow to move windows to a certain location. Use this workaround:
 
 **GDK_BACKEND=x11** ./appname
