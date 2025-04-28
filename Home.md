@@ -1,5 +1,7 @@
 **Welcome to the flh wiki!**
 
+[https://deepwiki.com/FiveTechSoft/FiveLinux3](https://deepwiki.com/FiveTechSoft/FiveLinux3)
+
 sudo zypper refresh
 
 sudo zypper update
